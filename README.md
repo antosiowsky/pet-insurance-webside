@@ -27,4 +27,4 @@ npm run preview    # out/ + Pages Functions lokalnie (wrangler), http://localhos
 
 Zobacz `.env.example`. Zmienne `NEXT_PUBLIC_*` są wbudowywane w czasie builda – po zmianie trzeba zrobić nowy deploy.
 
-Strona jest domyślnie ukryta przed wyszukiwarkami (`noindex`, `robots.txt` blokuje wszystko). Indeksowanie włącza `NEXT_PUBLIC_ALLOW_INDEXING=true` – dopiero po akceptacji treści i danych przez klientkę.
+Strona jest domyślnie ukryta przed wyszukiwarkami (`noindex`, `robots.txt` blokuje wyszukiwarki, dopuszczając jedynie boty podglądu linków social media). Indeksowanie włącza `NEXT_PUBLIC_ALLOW_INDEXING=true` – dopiero po akceptacji treści i danych przez klientkę.
